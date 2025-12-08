@@ -1,4 +1,6 @@
 const supabase = supabaseJs.createClient(SUPA_URL, SUPA_ANON_KEY);
+const email = user.email;
+document.getElementById("email").textContent = email;
 
 let currentSession = null;
 
@@ -14,7 +16,7 @@ async function cargarSesion() {
     }
 
     // Mostrar email del usuario
-    document.getElementById("user-email").textContent =
+    document.getElementById("userEmail").textContent =
         "Has iniciado sesión como: " + currentSession.user.email;
 }
 
@@ -26,3 +28,4 @@ document.getElementById("btn-logout").addEventListener("click", async () => {
 
 // ------------ INICIO ------------
 window.addEventListener("load", cargarSesion);
+

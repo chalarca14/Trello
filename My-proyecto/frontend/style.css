@@ -93,7 +93,7 @@ h1::after {
   animation: fadeInUp 0.6s ease-out;
   position: relative;
   z-index: 1;
-  border: 2px solid transparent;
+  cursor: pointer;
 }
 
 .btn:hover {
