@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citas - HealthSystems Corp</title>
+    <link rel="stylesheet" href="css/citas.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>BIENVENIDO A NUESTRO PORTAL DE CITAS</h2>
+            <h3>correo: <span id="emailText"></span></h3>
+
+            <ul class="nav-items">
+                <li class="sub-menu">
+                    <img src="img/perfil.png" width="50px" alt="">
+                    <ul class="sub-items">
+                        <li id="user-email">Nombre</li>
+                        <li id="user-email">Correo</li>
+                        <li id="user-email">ID</li>
+                        <li id="citas.html">Citas</li>
+                    </ul>
+                </li>
+
+                <li><a href="home.html"><button id="btn-salida"><img src="img/salida.png" width="50px"
+                                alt="salida"></button></a></li>
+            </ul>
+        </nav>
+
+    <div class="container">
+
+        <div class="formulario">
+
+            <h1>Agendación de Citas</h1>
+            <form action="">
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+                <br><br>
+
+                <label for="identificacion">Número de Identificación:</label>
+                <input type="text" id="identificacion" maxlength="10" pattern="\d{1,10}"
+                    oninput="this.value = this.value.replace(/[^0-9]/g, '').slice(0, 10)"
+                    placeholder="Máximo 10 números" />
+                <br><br>
+
+
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="especialidad">Especialidad Médica:</label>
+                <select id="especialidad" name="especialidad" required>
+                    <option value="">Seleccione una especialidad</option>
+                    <option value="medicina-general">Medicina General</option>
+                    <option value="pediatria">Pediatría</option>
+                    <option value="ginecologia">Ginecología</option>
+                    <option value="dermatologia">Dermatología</option>
+                    <option value="odontologia">Odontología</option>
+                    <option value="cardiologia">Cardiología</option>
+                    <option value="neurologia">Neurología</option>
+                    <option value="psicologia">Psicología</option>
+                    <option value="optometria">Optometría</option>
+                </select><br><br>
+
+                <label for="fecha">Fecha de la Cita:</label>
+                <input type="date" id="fecha" name="fecha" required><br><br>
+
+                <label for="hora">Hora de la Cita:</label>
+                <input type="time" id="hora" name="hora" required><br><br>
+
+                <button id="btn-confirmar" class="btn">Confirmar Cita</button>
+                <button id="btn-cancelar" class="btn btn-cancel">Cancelar</button>
+            </form>
+        </div>
+
+        <div class="historial">
+            <h2>Historial de Citas</h2>
+            <table class="tabla">
+                <thead>
+                    <tr>
+                        <th>Consultorio</th>
+                        <th>Especialidad</th>
+                        <th>Fecha</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-citas"></tbody>
+            </table>
+        </div>
+    </div>
+    <script src="citas.js"></script>
+
+</body>
+
+</html>

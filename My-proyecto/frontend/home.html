@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthSystems Corp - Home</title>
+    <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body>
+    <nav>
+        <h2>BIENVENIDO A NUESTRO PORTAL QUERIDO USUARIO</h2>
+        <h3>correo: <span id="emailText"></span></h3>
+        <ul class="nav-items">
+            <li class="sub-menu">
+                <img src="img/perfil.png" width="50px" alt="">
+                <ul class="sub-items">
+                    <li id="">Nombre</li>
+                    <li id="">Correo</li>
+                    <li id="">ID</li>
+                    <li id="citas.html">Citas</li>
+                </ul>
+            </li>
+
+            <li><a href="login.html"><button id="btn-salida"><img src="img/salida.png" width="50px" alt="salida"></button></a></li>
+        </ul>
+    </nav>
+
+    <div class="home-cont">
+
+        <section id="Acerca">
+            <h2>Acerca de Nosotros</h2>
+            <p>
+                HealthSystems Corp es un sistema diseñado para facilitar la reserva de consultorios médicos,
+                permitiendo a los pacientes agendar citas de forma rápida y segura.
+            </p>
+            <p>
+                Nuestro objetivo es mejorar la experiencia del paciente y optimizar el tiempo de los profesionales de la
+                salud.
+            </p>
+        </section>
+        <br>
+        <section id="Especialidades">
+            <h2>Especialidades Disponibles</h2>
+            <ul>
+                <li>Medicina General</li>
+                <li>Pediatría</li>
+                <li>Ginecología</li>
+                <li>Dermatología</li>
+                <li>Odontología</li>
+                <li>Cardiología</li>
+                <li>Neurología</li>
+                <li>Psicología</li>
+                <li>Optometría</li>
+            </ul>
+        </section>
+        <br>
+        <section id="citas">
+            <h2>¿Necesitas una cita?</h2>
+            <p>Selecciona el consultorio ideal para ti y agenda en segundos.</p>
+            <button><a href="citas.html" class="btn">Agendar Cita</a></button>
+        </section>
+
+        <footer class="footer">
+            <p>HealthSystems Corp © 2025 – Sistema de reservas de consultorios médicos</p>
+            <p>Desarrollado por el equipo de Software SENA</p>
+            <div class="footer-links">
+                <a href="home.html">Inicio</a>
+                <a href="citas.html">Agendar Cita</a>
+                <a href="#">3046800957 - 3134297509</a>
+            </div>
+        </footer>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="home.js"></script>
+</body>
+
+</html>

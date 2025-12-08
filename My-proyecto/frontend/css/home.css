@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #bdd6e0;
+    color: #333;
+    line-height: 1.6;
+}
+
+nav {
+    background: linear-gradient(135deg, #1d4252 0%, #1e93b9 50%, #2c5364 100%);
+    color: #ffffff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    box-shadow: 10px 12px 14px rgba(27, 68, 87, 0.658);
+}
+
+.nav-items{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 2rem;
+    cursor: pointer;
+}
+
+.sub-menu{
+    list-style: none;
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}
+
+.sub-items li{
+    list-style: none;
+    padding: 15px 20px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.sub-items{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    min-width: 250px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3 ease;
+    z-index: 1000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.sub-menu:hover .sub-items {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    color: black;
+}
+
+#btn-salida {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+#btn-salida img {
+    width: 30px;
+    height: 30px;
+}
+
+img{
+    filter: brightness(0) invert(1);
+}
+
+.home-cont{
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 135, 139, 0.986);
+}
+
+section{
+    margin-bottom: 20px;
+}
+
+section li{
+    list-style:square;
+    margin-left: 40px;
+}
+
+section button{
+    background-color: #1e93b9;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(30, 147, 185, 0.5);
+    margin-left: 80px;
+}
+
+section button:hover{
+    background-color: #166d85;
+}
+
+section a{
+    text-decoration: none;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+p{
+    margin-left: 10px;
+    text-indent: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #1d4252;
+    color: white;
+    margin-top: 20px;
+    box-shadow: inset 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+footer a{
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0 7px;
+}
+
+footer a:hover{
+    text-decoration: underline;
+}
