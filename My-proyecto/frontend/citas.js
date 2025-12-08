@@ -5,7 +5,8 @@ let citas = [];
 const tabla = document.getElementById("tabla-citas");
 const btnConfirmar = document.getElementById("btn-confirmar");
 const btnCancelar = document.getElementById("btn-cancelar");
-
+const email= localStorage.getItem("email");
+document.getElementById("emailText").textContent = email;
 // --- CONFIRMAR CITA ---
 btnConfirmar.addEventListener("click", (e) => {
     e.preventDefault();
