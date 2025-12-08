@@ -24,8 +24,10 @@ const loginForm = document.getElementById("loginForm");
 if (loginForm) {
     loginForm.addEventListener("submit", async e => {
         e.preventDefault();
-        const email = document.getElementById("email").value;
+        const email = document.getElementById("email").value
+        localStorage.setItem("email", email);
         const password = document.getElementById("password").value;
+        
 
         const res = await fetch(`${API_URL}/login`, {
             method: "POST",
