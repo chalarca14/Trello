@@ -37,7 +37,7 @@ if (loginForm) {
         alert(data.message);
 
         if (res.ok) {
-            window.location.href = "index.html";
+            window.location.href = "home.html";
         }
     });
 }
